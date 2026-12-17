@@ -1,0 +1,32 @@
+name: 软件问题
+description: 报告响集 SoundHub 的异常行为
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本
+      placeholder: 0.2.0-preview.1
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Windows 版本
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤与实际结果
+      description: 请勿公开私人音频、密码、令牌或个人文件路径。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: 诊断报告
+      description: 可从“更新与维护”导出。上传前请先检查内容。
